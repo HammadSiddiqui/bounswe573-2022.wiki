@@ -7,3 +7,4 @@ Project Report: https://github.com/HammadSiddiqui/bounswe573-2022/blob/main/cole
 
 Project URL: http://intersite.co
 
+Git Release: https://github.com/HammadSiddiqui/bounswe573-2022/releases/tag/v0.9
